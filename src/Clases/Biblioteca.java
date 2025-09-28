@@ -3,10 +3,14 @@ package Clases;
 import java.util.ArrayList;
 
 public class Biblioteca {
-    private final ArrayList<Libro> libros;
+    private String nombre;
+    private ArrayList<Libro> libros;
+    private ArrayList<Usuario> usuarios;
 
     public Biblioteca(String nombre, ArrayList<Usuario> usuarios, ArrayList<Libro> libros) {
         this.libros = libros;
+        this.usuarios = usuarios;
+        this.nombre = nombre;
     }
 
     public void prestarLibros(Libro libro, Usuario usuario) {

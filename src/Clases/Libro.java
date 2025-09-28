@@ -2,10 +2,12 @@ package Clases;
 
 public class Libro {
     private final String titulo;
+    private String autor;
     private boolean disponible;
 
     public Libro(String titulo, String autor, boolean disponible) {
         this.titulo = titulo;
+        this.autor = autor;
         this.disponible = true;
     }
 
